@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucia inutil tu puta madre jaajajaj</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+   
+        <header class="header">
+            <h1 class="title">
+                
+                Porque deberias venir con kok a los planes estos
+               
+            </h1>
+            <p class="subtitle">Currada historica para que me digas que no </p>
+        </header>
+
+      
+        <div class="sections-container">
+          
+            <section class="section" id="cine-section">
+                <div class="section-card cine-card">
+                    <div class="section-header cine-header">
+                        <h2>Bob esponja cornuo hijo de puta</h2>
+                        
+                    </div>
+                    
+                    <div class="reasons-container" id="cine-reasons">
+                  
+                    </div>
+
+                    <div style="padding: 0 45px 45px 45px;">
+                        <button class="btn btn-cine" onclick="toggleRazones('cine')">
+                           Ver por que
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+         
+            <section class="section" id="sushi-section">
+                <div class="section-card sushi-card">
+                    <div class="section-header sushi-header">
+                        <h2>Comer pescao tal</h2>
+                        
+                    </div>
+                    
+                    <div class="reasons-container" id="sushi-reasons">
+               
+                    </div>
+
+                    <div style="padding: 0 45px 45px 45px;">
+                        <button class="btn btn-sushi" onclick="toggleRazones('sushi')">
+                             Ver por que
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+       
+        <div class="final-section">
+            <p class="final-text">Si o no nigga </p>
+            <div class="buttons-container">
+                <button class="btn btn-final btn-si" onclick="mostrarRespuesta('si')">
+                    Enga
+                </button>
+                <button class="btn btn-final btn-no" onclick="mostrarRespuesta('no')">
+                   Jajajaj que pesao eres tio dejame
+                </button>
+            </div>
+        </div>
+
+        
+        <div id="modal-si" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal('si')">×</span>
+                <h2 id="modal-title-si">Vamos joder...</h2>
+                <p id="modal-message-si">porfavor saca tiempo para mi algun finde antes de que quiten la peli 🤤❤️</p>
+                <div id="confetti-container"></div>
+            </div>
+        </div>
+
+       
+        <div id="modal-no" class="modal">
+            <div class="modal-content modal-content-no">
+                <span class="close" onclick="cerrarModal('no')">×</span>
+                <h2 id="modal-title-no">Todos tus muertos</h2>
+                <p id="modal-message-no">bloqueame ya joder no puedo mas 💔</p>
+               
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

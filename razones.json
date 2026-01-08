@@ -1,0 +1,60 @@
+{
+  "cine": {
+    "titulo": "Ir al cine a ver al cabron de bob esponja",
+    "razones": [
+      {
+        "numero": 1,
+        "razon": "Es la pelicula de bob esponja y tengo muchas ganas de verla y si estas tu pues me lo paso mejor joder"
+      },
+      {
+        "numero": 2,
+        "razon": "No deberias perderte esta pelicula porque ya mismo se irá de la cartelera y no vas a poder disfrutar de esta experiencia con kock"
+      },
+      {
+        "numero": 3,
+        "razon": "Va a ser nuestra primera quedada si surge, por lo que sería un gran momento y si te veo pues te puedo dar la tarjeta que tanto deseas, (si es este finde no)"
+      },
+      {
+        "numero": 4,
+        "razon": "es bob esponja joder te lo vas a pasar igual de bien que en las llamadas hasta las 5 de la mañana"
+      },
+      {
+        "numero": 5,
+        "razon": "Porque es época de estar en el cine con el frío que hace dio mio que frio y dentro del cine se esta mejor"
+      },
+      {
+        "numero": 6,
+        "razon": "Podríamos charlar de manera chill sin ningún tipo de música molestando"
+      }
+    ]
+  },
+  "sushi": {
+    "titulo": "Come pescaito",
+    "razones": [
+      {
+        "numero": 1,
+        "razon": "Está muy bueno y seguro que te apetece comer porque llevas mucho tiempo sin comerlo y encima con el verdadero buffon te lo pasas mejor jeje"
+      },
+      {
+        "numero": 2,
+        "razon": "Es gratis venga"
+      },
+      {
+        "numero": 3,
+        "razon": "No hace falta que te preocupes en como ir ni nada porque ya lo tengo yo todo planeado... simplemente te pones a rebosar de comida y ya"
+      },
+      {
+        "numero": 4,
+        "razon": "Es otro lugar donde podríamos hablar serenamente sin ningún tipo de inconveniente, a lomejor es algo vergonzoso pero por algo se tiene que empezar"
+      },
+      {
+        "numero": 5,
+        "razon": "Hay chinitos y eso 0w0"
+      },
+      {
+        "numero": 6,
+        "razon": "y esta ultima te dejo lo que ha puesto chatgpt porque no tenia ni idea de mas:Una cena especial con alguien especial es lo que hace la vida hermosa 💖"
+      }
+    ]
+  }
+}
